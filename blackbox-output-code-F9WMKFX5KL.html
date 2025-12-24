@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven Coffee</title>
+    <style>
+        body { 
+            font-family: 'Arial', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f4f4f4; 
+            color: #333; 
+        }
+        header { 
+            background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); 
+            background-size: cover; 
+            background-position: center; 
+            color: white; 
+            text-align: center; 
+            padding: 3rem 1rem; 
+            position: relative; 
+        }
+        header::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; left: 0; right: 0; bottom: 0; 
+            background: rgba(0,0,0,0.5); 
+        }
+        header h1, header p { position: relative; z-index: 1; }
+        nav { 
+            background-color: #D2691E; 
+            padding: 0.5rem; 
+            text-align: center; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+        }
+        nav a { 
+            color: white; 
+            margin: 0 1rem; 
+            text-decoration: none; 
+            font-weight: bold; 
+        }
+        nav a:hover { text-decoration: underline; }
+        section { 
+            padding: 2rem; 
+            max-width: 1000px; 
+            margin: auto; 
+            background: white; 
+            margin-bottom: 1rem; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+        }
+        .menu-item { 
+            display: flex; 
+            align-items: center; 
+            border-bottom: 1px solid #ddd; 
+            padding: 1rem 0; 
+        }
+        .menu-item img { 
+            width: 100px; 
+            height: 100px; 
+            object-fit: cover; 
+            margin-right: 1rem; 
+            border-radius: 5px; 
+        }
+        .gallery { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 1rem; 
+        }
+        .gallery img { 
+            width: 100%; 
+            height: 150px; 
+            object-fit: cover; 
+            border-radius: 5px; 
+        }
+        .specials { 
+            background-color: #FFF8DC; 
+            border-left: 5px solid #D2691E; 
+            padding: 1rem; 
+            margin: 1rem 0; 
+        }
+        footer { 
+            background-color: #8B4513; 
+            color: white; 
+            text-align: center; 
+            padding: 1rem; 
+        }
+        .cta { 
+            background-color: #D2691E; 
+            color: white; 
+            padding: 1rem; 
+            text-align: center; 
+            margin: 2rem 0; 
+        }
+        .cta a { color: white; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Brew Haven Coffee</h1>
+        <p>Your cozy spot for the perfect brew in the heart of Anytown</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#specials">Specials</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+    <section id="home">
+        <h2>Welcome to Brew Haven</h2>
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Cozy Coffee Shop Interior" style="width: 100%; max-width: 600px; display: block; margin: 1rem auto; border-radius: 10px;">
+        <p>Located at 123 Main St, Anytown, USA. Open daily from 6 AM to 9 PM. Enjoy our freshly roasted coffee, artisanal pastries, and a warm, inviting atmosphere perfect for work or relaxation. Rated 4.8 stars by over 500 customers!</p>
+        <div class="cta">
+            <a href="#contact">Visit Us Today!</a>
+        </div>
+    </section>
+    
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Espresso">
+            <div>
+                <h3>Espresso</h3>
+                <p>$2.50 - Rich and bold Italian-style coffee, sourced from sustainable farms.</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Latte">
+            <div>
+                <h3>Latte</h3>
+                <p>$4.00 - Creamy espresso with steamed milk and a hint of vanilla.</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Croissant">
+            <div>
+                <h3>Croissant</h3>
+                <p>$3.50 - Flaky, buttery pastry baked fresh daily.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="specials">
+        <h2>Today's Specials</h2>
+        <div class="specials">
+            <h3>Morning Brew Deal</h3>
+            <p>Buy one coffee, get the second half off! Valid until 10 AM.</p>
+        </div>
+        <div class="specials">
+            <h3>Weekend Pastry Bundle</h3>
+            <p>Croissant + Latte for $6.50. Perfect for your weekend treat.</p>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Founded in 2010, Brew Haven has been a community favorite for over a decade. We source our beans from local roasters and focus on sustainability, quality, and creating a space where everyone feels at home. Our baristas are trained experts, and we use only the finest ingredients.</p>
+        <p>"Brew Haven is my go-to spot for the best espresso in town!" - Jane D., Local Customer</p>
+    </section>
+    
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Coffee Beans">
+            <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Coffee Cups">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Shop Interior">
+            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Coffee Art">
+        </div>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Phone: (123) 456-7890<br>Email: info@brewhaven.com<br>Find us on <a href="https://maps.app.goo.gl/bGJmHtwqyNCwQDPV6" target="_blank">Google Maps</a>.</p>
+        <p>Follow us on social media for updates and specials!</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Brew Haven Coffee. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        // Smooth scrolling and active nav highlight
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth' });
+                document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
